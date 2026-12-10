@@ -1,0 +1,431 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ghost Paper | Examination Security</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h2>GHOST PAPER</h2>
+            <p>Examination Security System</p>
+        </div>
+
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#devices">Device Management</a>
+            <a href="#recovery">Emergency Recovery</a>
+            <a href="#biometric">Biometric Authentication</a>
+            <a href="#questions">Question Bank</a>
+            <a href="#generation">Paper Generation</a>
+            <a href="#protection">Paper Protection</a>
+            <a href="#distribution">Paper Distribution</a>
+            <a href="#trustee">Trustee Approval</a>
+            <a href="#release">Time-Based Release</a>
+            <a href="#access">Paper Access</a>
+            <a href="#offline">Offline Retrieval</a>
+            <a href="#audit">Audit Logs</a>
+        </nav>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="top-header">
+            <div>
+                <h1>Ghost Paper Dashboard</h1>
+                <p>Secure Question Paper Management System</p>
+            </div>
+
+            <span class="system-status">System Dashboard</span>
+        </header>
+
+        <!-- DASHBOARD -->
+        <section id="dashboard" class="panel">
+
+            <h2>Dashboard Overview</h2>
+
+            <div class="dashboard-grid">
+
+                <div class="dashboard-card">
+                    <h3>Device Security</h3>
+                    <p>Manage registered examination devices.</p>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3>Biometric Security</h3>
+                    <p>Face recognition authentication.</p>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3>Question Bank</h3>
+                    <p>3,000 questions across 10 topics.</p>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3>Paper Protection</h3>
+                    <p>Encryption and integrity checking.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- DEVICE MANAGEMENT -->
+        <section id="devices" class="panel">
+
+            <h2>Device Management</h2>
+
+            <div class="form-group">
+
+                <label for="deviceId">Device ID</label>
+                <input type="text" id="deviceId" placeholder="Enter Device ID">
+
+                <label for="deviceName">Device Name</label>
+                <input type="text" id="deviceName" placeholder="Enter Device Name">
+
+                <label for="deviceType">Device Type</label>
+                <input type="text" id="deviceType" placeholder="Laptop / Desktop">
+
+                <button type="button" onclick="registerDevice()">
+                    Register Device
+                </button>
+
+            </div>
+
+            <button type="button" onclick="loadDevices()">
+                View Registered Devices
+            </button>
+
+            <div id="deviceList"></div>
+
+            <div class="form-group">
+
+                <label for="primaryDeviceId">Primary Device ID</label>
+                <input type="text" id="primaryDeviceId" placeholder="Enter Device ID">
+
+                <button type="button" onclick="setPrimaryDevice()">
+                    Set Primary Device
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- EMERGENCY RECOVERY -->
+        <section id="recovery" class="panel">
+
+            <h2>Emergency Device Recovery</h2>
+
+            <p>
+                Request recovery when the primary examination device
+                becomes unavailable.
+            </p>
+
+            <button type="button" onclick="requestRecovery()">
+                Request Device Recovery
+            </button>
+
+        </section>
+
+        <!-- BIOMETRIC AUTHENTICATION -->
+        <section id="biometric" class="panel">
+
+            <h2>Biometric Authentication</h2>
+
+            <div class="dashboard-grid">
+
+                <div class="dashboard-card">
+                    <h3>Face Recognition</h3>
+
+                    <p>Register the authorized person's face.</p>
+
+                    <button type="button" onclick="registerFace()">
+                        Register Face
+                    </button>
+
+                    <button type="button" onclick="verifyFace()">
+                        Verify Face
+                    </button>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3>Fingerprint Recognition</h3>
+
+                    <p>No fingerprint scanner is currently connected.</p>
+
+                    <button type="button" disabled>
+                        Unavailable
+                    </button>
+                </div>
+
+            </div>
+
+            <p class="note">
+                Face recognition is a prototype and does not include
+                reliable liveness detection.
+            </p>
+
+        </section>
+
+        <!-- QUESTION BANK -->
+        <section id="questions" class="panel">
+
+            <h2>Secure Question Bank</h2>
+
+            <div class="dashboard-grid">
+
+                <div class="dashboard-card">
+                    <h3>3,000 Questions</h3>
+                    <p>Total questions in the question bank.</p>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3>10 Topics</h3>
+                    <p>Questions organized by topic.</p>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3>40 Setters</h3>
+                    <p>Question contributors.</p>
+                </div>
+
+            </div>
+
+            <button type="button" onclick="validateQuestionBank()">
+                Validate Question Bank
+            </button>
+
+        </section>
+
+        <!-- PAPER GENERATION -->
+        <section id="generation" class="panel">
+
+            <h2>Question Paper Generation</h2>
+
+            <p>
+                Generate a shuffled paper using the available questions
+                from the validated question bank.
+            </p>
+
+            <button type="button" onclick="generatePaper()">
+                Generate Question Paper
+            </button>
+
+            <div id="paperResults">
+                <p>Generated question paper will appear here.</p>
+            </div>
+
+        </section>
+
+        <!-- PAPER PROTECTION -->
+        <section id="protection" class="panel">
+
+            <h2>Question Paper Protection</h2>
+
+            <div class="dashboard-grid">
+
+                <div class="dashboard-card">
+                    <h3>Paper Encryption</h3>
+
+                    <p>Encrypt the generated examination paper.</p>
+
+                    <button type="button" onclick="runAction('/api/encrypt')">
+                        Encrypt Paper
+                    </button>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3>Paper Integrity</h3>
+
+                    <p>Check whether the examination paper has changed.</p>
+
+                    <button type="button" onclick="runAction('/api/hash')">
+                        Generate Hash
+                    </button>
+
+                    <button type="button" onclick="runAction('/api/verify')">
+                        Verify Integrity
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PAPER DISTRIBUTION -->
+        <section id="distribution" class="panel">
+
+            <h2>Secure Multi-Device Distribution</h2>
+
+            <p>
+                Distribute the protected examination paper
+                to authorized devices.
+            </p>
+
+            <button type="button" onclick="runAction('/api/distribute')">
+                Distribute Paper
+            </button>
+
+        </section>
+
+        <!-- TRUSTEE APPROVAL -->
+        <section id="trustee" class="panel">
+
+            <h2>Trustee Approval</h2>
+
+            <p>
+                Submit trustee approval information for
+                emergency device recovery.
+            </p>
+
+            <form id="trusteeForm">
+
+                <label for="trusteeIds">Trustee IDs</label>
+
+                <input
+                    type="text"
+                    id="trusteeIds"
+                    name="trustee_ids"
+                    placeholder="Example: T1,T2,T3"
+                    required
+                >
+
+                <button type="submit">
+                    Submit Trustee Approval
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- TIME-BASED RELEASE -->
+        <section id="release" class="panel">
+
+            <h2>Time-Based Paper Release</h2>
+
+            <p>
+                Release the examination paper according to
+                the configured release conditions.
+            </p>
+
+            <button type="button" onclick="runAction('/api/release')">
+                Check Paper Release
+            </button>
+
+        </section>
+
+        <!-- PAPER ACCESS -->
+        <section id="access" class="panel">
+
+            <h2>Secure Paper Access</h2>
+
+            <p>
+                Enter the registered Device ID to check authorization
+                before accessing the examination paper.
+            </p>
+
+            <div class="form-group">
+
+                <label for="accessDeviceId">Registered Device ID</label>
+
+                <input
+                    type="text"
+                    id="accessDeviceId"
+                    name="device_id"
+                    placeholder="Enter Registered Device ID"
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="button" onclick="checkPaperAccess()">
+                    Check Paper Access
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- OFFLINE RETRIEVAL -->
+        <section id="offline" class="panel">
+
+            <h2>Offline Paper Retrieval</h2>
+
+            <p>
+                Retrieve the locally available examination paper
+                when network access is unavailable.
+            </p>
+
+            <form id="offlineForm">
+
+                <label for="offlineDeviceId">Registered Device ID</label>
+
+                <input
+                    type="text"
+                    id="offlineDeviceId"
+                    name="device_id"
+                    placeholder="Enter Registered Device ID"
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit">
+                    Retrieve Paper
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- AUDIT LOGS -->
+        <section id="audit" class="panel">
+
+            <h2>Audit Logs</h2>
+
+            <p>
+                View recorded system activities and security events.
+            </p>
+
+            <button type="button" onclick="loadAuditLogs()">
+                View Audit Logs
+            </button>
+
+            <div id="auditLogs"></div>
+
+        </section>
+
+        <!-- SYSTEM OUTPUT -->
+        <section class="panel output-panel">
+
+            <h2>System Output</h2>
+
+            <pre id="output">Welcome to Ghost Paper Security System.</pre>
+
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <p>Ghost Paper | Examination Security System</p>
+        </footer>
+
+    </main>
+
+</div>
+
+<!-- JAVASCRIPT -->
+<script src="{{ url_for('static', filename='app.js') }}" defer></script>
+
+</body>
+</html>
