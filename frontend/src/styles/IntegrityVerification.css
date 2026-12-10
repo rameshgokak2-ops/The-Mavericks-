@@ -1,0 +1,220 @@
+
+/* =========================================
+   GHOST PAPER - INTEGRITY VERIFICATION
+========================================= */
+
+.integrity-verification-page {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* PAPER UPLOAD AREA */
+
+.integrity-upload-area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-height: 220px;
+    padding: 24px;
+    background: #F7F9FC;
+    border: 2px dashed var(--slate);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.integrity-upload-area svg {
+    color: #967438;
+}
+
+.integrity-upload-area h4 {
+    color: var(--primary);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.integrity-upload-area p {
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+.integrity-upload-area input {
+    max-width: 100%;
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+.integrity-upload-area input::file-selector-button {
+    padding: 9px 14px;
+    margin-right: 10px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: var(--white);
+    color: var(--primary);
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.integrity-upload-area input:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+/* VERIFICATION FORM */
+
+.integrity-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.integrity-form label {
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.integrity-form input {
+    width: 100%;
+    padding: 13px 15px;
+    background: #F7F9FC;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    color: var(--primary);
+    font-size: 13px;
+}
+
+.integrity-form input::placeholder {
+    color: var(--text-muted);
+}
+
+.integrity-form input:disabled {
+    cursor: not-allowed;
+}
+
+.integrity-form .primary-action-button {
+    width: 100%;
+    justify-content: center;
+    margin-top: 8px;
+}
+
+/* VERIFICATION RESULTS */
+
+.integrity-result-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.integrity-result-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.integrity-result-row > svg {
+    color: var(--text-muted);
+    flex-shrink: 0;
+}
+
+.integrity-result-row > div {
+    flex: 1;
+    min-width: 0;
+}
+
+.integrity-result-row h4 {
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.integrity-result-row p {
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.integrity-result-row span {
+    padding: 6px 10px;
+    background: #F0F4F8;
+    color: var(--text-secondary);
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+/* VERIFICATION SUMMARY */
+
+.integrity-result-summary {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-height: 160px;
+    margin-top: 24px;
+    padding: 24px;
+    background: #F7F9FC;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.integrity-result-summary svg {
+    color: #967438;
+}
+
+.integrity-result-summary h4 {
+    color: var(--primary);
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.integrity-result-summary p {
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* VERIFICATION RECORDS */
+
+.integrity-verification-page .question-table {
+    min-width: 780px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    .integrity-upload-area {
+        min-height: 180px;
+        padding: 18px;
+    }
+
+    .integrity-result-row {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .integrity-result-row span {
+        margin-left: 30px;
+    }
+
+    .integrity-result-row h4 {
+        font-size: 12px;
+    }
+
+    .integrity-result-row p {
+        font-size: 11px;
+    }
+
+    .integrity-result-summary {
+        padding: 18px;
+    }
+}

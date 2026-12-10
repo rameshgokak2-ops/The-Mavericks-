@@ -1,0 +1,235 @@
+
+/* =========================================
+   GHOST PAPER - SECURE PAPER RELEASE
+========================================= */
+
+.secure-release-page {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* RELEASE BANNER */
+
+.release-banner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 16px;
+    padding: 48px 24px;
+    background: linear-gradient(
+        135deg,
+        #102A43,
+        #081C2D
+    );
+    border-radius: 12px;
+    color: var(--white);
+}
+
+.release-lock-icon {
+    width: 90px;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(197, 160, 89, 0.35);
+    border-radius: 50%;
+    color: var(--gold);
+}
+
+.release-banner-label {
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.release-banner h2 {
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.release-banner > p:not(.release-banner-label) {
+    max-width: 520px;
+    color: var(--slate);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.release-banner-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 16px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 30px;
+    color: var(--slate);
+    font-size: 12px;
+}
+
+.release-banner-status svg {
+    color: var(--gold);
+}
+
+/* RELEASE SCHEDULE */
+
+.release-schedule {
+    display: flex;
+    flex-direction: column;
+}
+
+.schedule-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.schedule-row span {
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+
+.schedule-row strong {
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 600;
+    text-align: right;
+}
+
+/* RELEASE COUNTDOWN */
+
+.release-countdown {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-top: 24px;
+    padding: 24px 16px;
+    background: #F7F9FC;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.release-countdown svg {
+    color: #967438;
+}
+
+.release-countdown h3 {
+    color: var(--primary);
+    font-size: 36px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    font-variant-numeric: tabular-nums;
+}
+
+.release-countdown p {
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+/* RELEASE AUTHORIZATION */
+
+.release-checklist {
+    display: flex;
+    flex-direction: column;
+}
+
+.release-check-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.release-check-item:last-child {
+    border-bottom: none;
+}
+
+.release-check-icon {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    background: #F0F4F8;
+    border-radius: 8px;
+    color: var(--primary);
+}
+
+.release-check-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.release-check-text h4 {
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.release-check-text p {
+    color: var(--text-secondary);
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.release-check-status {
+    padding: 6px 10px;
+    background: #F0F4F8;
+    border-radius: 5px;
+    color: var(--text-secondary);
+    font-size: 10px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* RELEASE RECORDS */
+
+.secure-release-page .question-table {
+    min-width: 700px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+    .release-banner {
+        padding: 32px 18px;
+    }
+
+    .release-banner h2 {
+        font-size: 24px;
+    }
+
+    .release-lock-icon {
+        width: 70px;
+        height: 70px;
+    }
+
+    .release-countdown h3 {
+        font-size: 28px;
+    }
+
+    .release-check-item {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .release-check-status {
+        margin-left: 54px;
+    }
+
+    .schedule-row span,
+    .schedule-row strong {
+        font-size: 12px;
+    }
+}

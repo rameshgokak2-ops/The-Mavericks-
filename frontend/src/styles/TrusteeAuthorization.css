@@ -1,0 +1,145 @@
+
+/* =========================================
+   GHOST PAPER - TRUSTEE AUTHORIZATION
+========================================= */
+
+.trustee-authorization-page {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* TRUSTEE GRID */
+
+.trustee-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 16px;
+    margin: 24px 0;
+}
+
+.trustee-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 22px 12px;
+    background: #F7F9FC;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.trustee-avatar {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #E8EEF4;
+    color: var(--primary);
+    border-radius: 50%;
+}
+
+.trustee-item h4 {
+    color: var(--primary);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.trustee-item span {
+    color: var(--text-muted);
+    font-size: 11px;
+}
+
+.trustee-indicator {
+    width: 100%;
+    height: 6px;
+    background: var(--border);
+    border-radius: 20px;
+    margin-top: 5px;
+}
+
+/* RELEASE CONDITIONS */
+
+.release-condition-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.release-condition-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.release-condition-row:last-child {
+    border-bottom: none;
+}
+
+.release-condition-row svg {
+    color: var(--text-muted);
+    flex-shrink: 0;
+}
+
+.release-condition-row span {
+    flex: 1;
+    color: var(--primary);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.release-condition-row strong {
+    padding: 6px 12px;
+    background: #F0F4F8;
+    color: var(--text-secondary);
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* AUTHORIZATION RECORDS */
+
+.trustee-authorization-page .question-table {
+    min-width: 600px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1100px) {
+    .trustee-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .trustee-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .trustee-item {
+        padding: 18px 10px;
+    }
+
+    .trustee-avatar {
+        width: 48px;
+        height: 48px;
+    }
+
+    .release-condition-row {
+        gap: 10px;
+    }
+
+    .release-condition-row span {
+        font-size: 12px;
+    }
+
+    .release-condition-row strong {
+        font-size: 10px;
+        padding: 5px 8px;
+    }
+}

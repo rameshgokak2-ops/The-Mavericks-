@@ -1,0 +1,73 @@
+
+/* =========================================
+   GHOST PAPER - EXAMINATION CENTRES
+========================================= */
+
+.exam-centres-page {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* CENTRE AUTHENTICATION */
+
+.centre-security-status {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    min-height: 190px;
+    padding: 24px;
+    background: #F7F9FC;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    text-align: center;
+}
+
+.centre-security-status svg {
+    color: #967438;
+}
+
+.centre-security-status h4 {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--primary);
+}
+
+.centre-security-status p {
+    max-width: 340px;
+    font-size: 13px;
+    line-height: 1.7;
+    color: var(--text-secondary);
+}
+
+/* CENTRE DIRECTORY */
+
+.exam-centres-page .question-table {
+    min-width: 750px;
+}
+
+.exam-centres-page .question-filters select {
+    min-width: 190px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+    .centre-security-status {
+        min-height: 160px;
+        padding: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .exam-centres-page .question-filters select {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .centre-security-status p {
+        font-size: 12px;
+    }
+}

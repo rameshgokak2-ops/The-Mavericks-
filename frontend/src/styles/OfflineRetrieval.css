@@ -1,0 +1,210 @@
+
+/* =========================================
+   GHOST PAPER - OFFLINE RETRIEVAL
+========================================= */
+
+.offline-retrieval-page {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* ENCRYPTED PAPER STORAGE */
+
+.offline-storage-status {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    min-height: 220px;
+    padding: 24px;
+    background: #F7F9FC;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.offline-storage-status svg {
+    color: #967438;
+}
+
+.offline-storage-status h4 {
+    color: var(--primary);
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.offline-storage-status p {
+    max-width: 340px;
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.offline-full-button {
+    width: 100%;
+    justify-content: center;
+    margin-top: 18px;
+}
+
+/* RELEASE PAYLOAD */
+
+.offline-payload-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.offline-payload-form label {
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.offline-payload-form textarea {
+    width: 100%;
+    min-height: 150px;
+    padding: 16px;
+    background: #F7F9FC;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--primary);
+    font-size: 13px;
+    resize: vertical;
+}
+
+.offline-payload-form textarea::placeholder {
+    color: var(--text-muted);
+}
+
+.offline-payload-form textarea:disabled {
+    cursor: not-allowed;
+}
+
+.payload-information {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    color: var(--text-secondary);
+    font-size: 11px;
+}
+
+/* OFFLINE WORKFLOW */
+
+.offline-workflow {
+    display: flex;
+    flex-direction: column;
+}
+
+.offline-workflow-step {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 22px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.offline-workflow-step:last-child {
+    border-bottom: none;
+}
+
+.offline-step-number {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    background: var(--primary);
+    color: var(--white);
+    border-radius: 50%;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.offline-step-icon {
+    width: 46px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    background: #F7F2E7;
+    color: #967438;
+    border-radius: 8px;
+}
+
+.offline-step-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.offline-step-content h4 {
+    color: var(--primary);
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.offline-step-content p {
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.offline-step-status {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 12px;
+    background: #F0F4F8;
+    color: var(--text-secondary);
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+/* OFFLINE RECORDS */
+
+.offline-retrieval-page .question-table {
+    min-width: 750px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    .offline-storage-status {
+        min-height: 180px;
+        padding: 18px;
+    }
+
+    .offline-workflow-step {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .offline-step-icon {
+        width: 36px;
+        height: 36px;
+    }
+
+    .offline-step-content h4 {
+        font-size: 13px;
+    }
+
+    .offline-step-content p {
+        font-size: 11px;
+    }
+
+    .offline-step-status {
+        margin-left: 86px;
+    }
+
+    .payload-information {
+        font-size: 10px;
+    }
+}
