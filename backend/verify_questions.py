@@ -1,5 +1,5 @@
 
-from database import get_connection
+from backend.database import get_connection
 
 with get_connection() as conn:
     total = conn.execute(

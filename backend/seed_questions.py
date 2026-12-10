@@ -1,6 +1,6 @@
 
 import sqlite3
-from database import DB_PATH, initialize_database
+from backend.database import DB_PATH, initialize_database
 
 TOTAL_QUESTIONS = 3000
 TOTAL_TOPICS = 10
