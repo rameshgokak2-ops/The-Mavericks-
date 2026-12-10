@@ -1,0 +1,342 @@
+/* ==========================================
+   GHOST PAPER - RECEIVER DASHBOARD
+   TEAM: THE MAVERICKS
+   ========================================== */
+
+.receiver-dashboard {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+    min-width: 0;
+}
+
+
+/* ==========================================
+   WELCOME BANNER
+   ========================================== */
+
+.receiver-welcome {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 32px;
+    background: #102A43;
+    border-radius: 12px;
+    color: #FFFFFF;
+    border-left: 5px solid #C5A059;
+}
+
+.receiver-welcome-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.receiver-eyebrow {
+    color: #C5A059;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+    margin-bottom: 12px;
+}
+
+.receiver-welcome h2 {
+    color: #FFFFFF;
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    overflow-wrap: anywhere;
+}
+
+.receiver-welcome-content > p:not(.receiver-eyebrow) {
+    color: #BCCCDC;
+    font-size: 15px;
+}
+
+.receiver-centre-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.receiver-centre-meta span {
+    padding: 9px 14px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 6px;
+    color: #FFFFFF;
+    font-size: 13px;
+}
+
+.receiver-welcome-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100px;
+    height: 100px;
+    flex-shrink: 0;
+    color: #C5A059;
+    background: rgba(197, 160, 89, 0.10);
+    border: 1px solid rgba(197, 160, 89, 0.35);
+    border-radius: 16px;
+}
+
+
+/* ==========================================
+   SECURITY REQUIREMENTS
+   ========================================== */
+
+.receiver-requirements {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+}
+
+.receiver-requirement {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 0;
+    border-bottom: 1px solid #E5EAF0;
+}
+
+.receiver-requirement:last-child {
+    border-bottom: none;
+}
+
+.receiver-requirement-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    background: #F4F7FA;
+    color: #102A43;
+}
+
+.receiver-requirement-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.receiver-requirement-text h4 {
+    color: #102A43;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.receiver-requirement-text p {
+    color: #627D98;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+
+/* ==========================================
+   ASSIGNED EXAMINATION PAPERS
+   ========================================== */
+
+.receiver-paper-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 24px;
+}
+
+.receiver-paper {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 24px;
+    border: 1px solid #D9E2EC;
+    border-radius: 10px;
+    background: #FFFFFF;
+}
+
+.receiver-paper-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 72px;
+    flex-shrink: 0;
+    color: #C5A059;
+    background: #102A43;
+    border-radius: 8px;
+}
+
+.receiver-paper-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.receiver-paper-content h3 {
+    color: #102A43;
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.receiver-paper-id {
+    font-size: 12px;
+    color: #627D98;
+    overflow-wrap: anywhere;
+    line-height: 1.6;
+}
+
+.receiver-paper-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+.receiver-paper-meta span {
+    padding: 6px 10px;
+    background: #F4F7FA;
+    border: 1px solid #D9E2EC;
+    border-radius: 5px;
+    color: #334E68;
+    font-size: 12px;
+}
+
+.receiver-paper-note {
+    margin-top: 12px;
+    font-size: 12px;
+    color: #627D98;
+    line-height: 1.6;
+}
+
+.receiver-paper-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 14px;
+    flex-shrink: 0;
+}
+
+.receiver-paper-actions .generation-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.receiver-paper-actions button {
+    white-space: nowrap;
+}
+
+.receiver-paper-actions button:disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
+}
+
+
+/* ==========================================
+   CENTRE INFORMATION
+   ========================================== */
+
+.receiver-dashboard .constraint-row {
+    gap: 16px;
+}
+
+.receiver-dashboard .constraint-row strong {
+    text-align: right;
+    overflow-wrap: anywhere;
+    min-width: 0;
+}
+
+.receiver-dashboard .statistic-card h3 {
+    overflow-wrap: anywhere;
+}
+
+.receiver-dashboard .dashboard-notice {
+    line-height: 1.7;
+}
+
+
+/* ==========================================
+   RESPONSIVE DESIGN
+   ========================================== */
+
+@media (max-width: 1100px) {
+
+    .receiver-paper {
+        flex-wrap: wrap;
+    }
+
+    .receiver-paper-actions {
+        width: 100%;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .receiver-dashboard {
+        gap: 18px;
+    }
+
+    .receiver-welcome {
+        padding: 24px;
+    }
+
+    .receiver-welcome h2 {
+        font-size: 24px;
+    }
+
+    .receiver-welcome-icon {
+        display: none;
+    }
+
+    .receiver-paper-list {
+        padding: 16px;
+    }
+
+    .receiver-paper {
+        padding: 18px;
+        gap: 14px;
+    }
+
+    .receiver-requirement {
+        flex-wrap: wrap;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .receiver-welcome {
+        padding: 20px;
+    }
+
+    .receiver-centre-meta {
+        flex-direction: column;
+    }
+
+    .receiver-paper {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .receiver-paper-content {
+        width: 100%;
+    }
+
+    .receiver-paper-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .receiver-paper-actions button {
+        width: 100%;
+        justify-content: center;
+    }
+
+}

@@ -1,0 +1,500 @@
+/* ==========================================
+   BATCH HISTORY
+   TEAM: THE MAVERICKS
+========================================== */
+
+.batch-history {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    background: #ffffff;
+    border: 1px solid #dce4ec;
+    border-radius: 12px;
+    padding: 26px;
+    min-width: 0;
+}
+
+
+/* ==========================================
+   HEADER
+========================================== */
+
+.history-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.history-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.history-heading-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    background: #f6f1e7;
+    color: #a17c35;
+}
+
+.history-heading h2,
+.history-detail-title h2 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 650;
+    color: #102a43;
+}
+
+.history-heading p,
+.history-detail-title p {
+    margin: 6px 0 0;
+    color: #627d98;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+/* ==========================================
+   REFRESH BUTTON
+========================================== */
+
+.history-refresh-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 16px;
+    background: #ffffff;
+    border: 1px solid #bcccdc;
+    border-radius: 7px;
+    color: #102a43;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.history-refresh-button:hover:not(:disabled) {
+    background: #f4f7fa;
+}
+
+
+/* ==========================================
+   INFORMATION
+========================================== */
+
+.history-information {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 16px;
+    background: #f4f7fa;
+    border: 1px solid #dce4ec;
+    border-left: 3px solid #c5a059;
+    border-radius: 6px;
+    color: #486581;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.history-information svg {
+    flex-shrink: 0;
+    color: #a17c35;
+}
+
+
+/* ==========================================
+   TABLE
+========================================== */
+
+.history-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid #dce4ec;
+    border-radius: 8px;
+}
+
+.history-table {
+    width: 100%;
+    min-width: 1050px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.history-table thead {
+    background: #f4f7fa;
+}
+
+.history-table th {
+    padding: 15px 16px;
+    font-size: 12px;
+    font-weight: 650;
+    color: #486581;
+    white-space: nowrap;
+    border-bottom: 1px solid #dce4ec;
+}
+
+.history-table td {
+    padding: 18px 16px;
+    font-size: 13px;
+    color: #334e68;
+    vertical-align: middle;
+    border-bottom: 1px solid #e8edf2;
+}
+
+.history-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.history-table tbody tr:hover {
+    background: #fafbfd;
+}
+
+
+/* ==========================================
+   BATCH DETAILS
+========================================== */
+
+.history-batch-name {
+    font-size: 14px;
+    font-weight: 650;
+    color: #102a43;
+    margin-bottom: 6px;
+}
+
+.history-batch-id {
+    max-width: 260px;
+    font-size: 11px;
+    color: #627d98;
+    overflow-wrap: anywhere;
+    line-height: 1.6;
+}
+
+.history-created-by {
+    font-size: 11px;
+    color: #829ab1;
+    margin-top: 5px;
+}
+
+
+/* ==========================================
+   STATUS LABELS
+========================================== */
+
+.history-status {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: 650;
+    white-space: nowrap;
+}
+
+.history-passed {
+    background: #e8f5ee;
+    color: #217a4b;
+}
+
+.history-failed {
+    background: #fce8e8;
+    color: #b42318;
+}
+
+.history-pending {
+    background: #fbf3df;
+    color: #946200;
+}
+
+
+/* ==========================================
+   VIEW BATCH BUTTON
+========================================== */
+
+.history-view-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 9px 13px;
+    background: #102a43;
+    color: #ffffff;
+    border: 1px solid #102a43;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.history-view-button:hover:not(:disabled) {
+    background: #243b53;
+}
+
+
+/* ==========================================
+   PAGINATION
+========================================== */
+
+.history-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    font-size: 12px;
+    color: #627d98;
+}
+
+.history-pagination {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.history-pagination button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 8px 12px;
+    background: #ffffff;
+    color: #102a43;
+    border: 1px solid #bcccdc;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.history-pagination button:hover:not(:disabled) {
+    background: #f4f7fa;
+}
+
+.history-pagination span {
+    font-size: 12px;
+    color: #486581;
+    font-weight: 500;
+}
+
+
+/* ==========================================
+   LOADING AND EMPTY STATES
+========================================== */
+
+.history-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 220px;
+    padding: 30px;
+    text-align: center;
+    background: #f8fafc;
+    border: 1px dashed #bcccdc;
+    border-radius: 8px;
+    color: #627d98;
+}
+
+.history-empty svg {
+    color: #a17c35;
+    margin-bottom: 14px;
+}
+
+.history-empty h3 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: #102a43;
+}
+
+.history-empty p {
+    margin: 8px 0 0;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+/* ==========================================
+   ERROR MESSAGE
+========================================== */
+
+.history-error {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 16px;
+    background: #fff1f0;
+    border: 1px solid #f5c2c0;
+    border-radius: 7px;
+    color: #b42318;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.history-error svg {
+    flex-shrink: 0;
+}
+
+
+/* ==========================================
+   SAVED BATCH DETAIL
+========================================== */
+
+.history-detail-header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #dce4ec;
+}
+
+.history-back-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 15px;
+    background: #ffffff;
+    color: #102a43;
+    border: 1px solid #bcccdc;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.history-back-button:hover {
+    background: #f4f7fa;
+}
+
+.history-detail-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.history-detail-title svg {
+    color: #a17c35;
+    flex-shrink: 0;
+}
+
+
+/* ==========================================
+   DISABLED BUTTONS
+========================================== */
+
+.history-refresh-button:disabled,
+.history-view-button:disabled,
+.history-pagination button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+
+/* ==========================================
+   KEYBOARD ACCESSIBILITY
+========================================== */
+
+.batch-history button:focus-visible {
+    outline: 2px solid #a17c35;
+    outline-offset: 3px;
+}
+
+
+/* ==========================================
+   LOADING ANIMATION
+========================================== */
+
+.history-spinner {
+    animation: history-spin 1s linear infinite;
+}
+
+@keyframes history-spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .history-spinner {
+        animation: none;
+    }
+}
+
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 768px) {
+
+    .batch-history {
+        padding: 18px;
+        gap: 18px;
+    }
+
+    .history-header {
+        align-items: flex-start;
+    }
+
+    .history-heading h2,
+    .history-detail-title h2 {
+        font-size: 18px;
+    }
+
+    .history-footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .batch-history {
+        padding: 14px;
+    }
+
+    .history-heading {
+        align-items: flex-start;
+    }
+
+    .history-heading-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .history-refresh-button {
+        width: 100%;
+    }
+
+    .history-pagination {
+        width: 100%;
+        justify-content: space-between;
+        gap: 6px;
+    }
+
+    .history-pagination button {
+        padding: 8px;
+    }
+
+}

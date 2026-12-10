@@ -1,0 +1,470 @@
+.secure-distribution-page {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* Distribution Banner */
+
+.distribution-banner {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 32px;
+    background: linear-gradient(135deg, #102A43, #243F58);
+    color: #FFFFFF;
+    border-radius: 14px;
+}
+
+.distribution-banner-icon {
+    width: 84px;
+    height: 84px;
+    min-width: 84px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(197, 160, 89, 0.12);
+    border: 1px solid rgba(197, 160, 89, 0.4);
+    border-radius: 50%;
+    color: #C5A059;
+}
+
+.distribution-banner span {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #C5A059;
+}
+
+.distribution-banner h2 {
+    font-size: 28px;
+    margin: 8px 0;
+    font-weight: 700;
+}
+
+.distribution-banner p {
+    font-size: 14px;
+    color: #BCCCDC;
+    line-height: 1.7;
+    max-width: 750px;
+}
+
+/* Sender and Receiver Panels */
+
+.distribution-panel-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.distribution-panel-heading {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border);
+}
+
+.distribution-role-icon {
+    width: 60px;
+    height: 60px;
+    min-width: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #EDF2F7;
+    color: #102A43;
+    border-radius: 12px;
+}
+
+.distribution-role-icon.gold {
+    background: #F7F2E7;
+    color: #967438;
+}
+
+.distribution-panel-heading h3 {
+    font-size: 20px;
+    color: var(--text-primary);
+    margin-bottom: 5px;
+}
+
+.distribution-panel-heading p {
+    font-size: 13px;
+    color: var(--text-secondary);
+}
+
+/* Distribution Details */
+
+.distribution-details {
+    margin: 16px 0 24px;
+}
+
+.distribution-details > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.distribution-details > div:last-child {
+    border-bottom: none;
+}
+
+.distribution-details span {
+    font-size: 13px;
+    color: var(--text-secondary);
+}
+
+.distribution-details strong {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-primary);
+    text-align: right;
+}
+
+/* Action Buttons */
+
+.distribution-action-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 13px 18px;
+    background: var(--primary);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.distribution-action-button:not(:disabled):hover {
+    background: var(--primary-light);
+}
+
+.distribution-action-button:disabled {
+    background: #E2E8F0;
+    color: #62788A;
+    opacity: 1;
+    cursor: not-allowed;
+}
+
+/* Primary and Backup Devices */
+
+.distribution-device-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 24px;
+}
+
+.distribution-device {
+    padding: 24px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: #F8FAFC;
+}
+
+.distribution-device h3 {
+    font-size: 18px;
+    margin-top: 16px;
+    margin-bottom: 6px;
+    color: var(--text-primary);
+}
+
+.distribution-device > p {
+    font-size: 13px;
+    color: var(--text-secondary);
+}
+
+.distribution-status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 7px 12px;
+    border-radius: 6px;
+    background: #EDF2F7;
+    color: #62788A;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* Security Notice */
+
+.distribution-security-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    margin-top: 24px;
+    padding: 18px;
+    background: #F7F2E7;
+    border: 1px solid #E8D8B6;
+    border-radius: 8px;
+}
+
+.distribution-security-notice svg {
+    flex-shrink: 0;
+    color: #967438;
+}
+
+.distribution-security-notice p {
+    font-size: 13px;
+    color: #795E2D;
+    line-height: 1.7;
+}
+
+/* Distribution Progress */
+
+.distribution-progress {
+    padding: 24px;
+    margin-top: 24px;
+    background: #F8FAFC;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.distribution-progress-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.distribution-progress-heading span {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.distribution-progress-heading strong {
+    font-size: 13px;
+    color: var(--text-secondary);
+}
+
+.distribution-progress-track {
+    height: 12px;
+    width: 100%;
+    background: #E2E8F0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.distribution-progress p {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-top: 12px;
+}
+
+/* Delivery Statistics */
+
+.distribution-delivery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.distribution-delivery-grid > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 24px 16px;
+    background: #FFFFFF;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.distribution-delivery-grid svg {
+    color: #967438;
+}
+
+.distribution-delivery-grid strong {
+    font-size: 26px;
+    color: var(--text-primary);
+}
+
+.distribution-delivery-grid span {
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+
+/* Distribution Workflow */
+
+.distribution-workflow {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.distribution-workflow-step {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 18px;
+    background: #F8FAFC;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.distribution-step-number {
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #102A43;
+    color: #C5A059;
+    border-radius: 50%;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.distribution-step-icon {
+    width: 46px;
+    height: 46px;
+    min-width: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #F7F2E7;
+    color: #967438;
+    border-radius: 10px;
+}
+
+.distribution-step-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.distribution-step-content h4 {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 5px;
+}
+
+.distribution-step-content p {
+    font-size: 13px;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+/* Distribution Records */
+
+.secure-distribution-page .question-table {
+    min-width: 1100px;
+}
+
+.secure-distribution-page .question-filters {
+    flex-wrap: wrap;
+}
+
+.secure-distribution-page .question-search {
+    flex: 1;
+    min-width: 220px;
+}
+
+.secure-distribution-page .question-table th {
+    white-space: nowrap;
+}
+
+/* Responsive Design */
+
+@media (max-width: 1100px) {
+
+    .distribution-delivery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 1000px) {
+
+    .distribution-panel-grid,
+    .distribution-device-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .secure-distribution-page {
+        gap: 18px;
+    }
+
+    .distribution-banner {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 24px;
+        gap: 18px;
+    }
+
+    .distribution-banner h2 {
+        font-size: 23px;
+    }
+
+    .distribution-banner-icon {
+        width: 64px;
+        height: 64px;
+        min-width: 64px;
+    }
+
+    .distribution-device {
+        padding: 18px;
+    }
+
+    .distribution-workflow-step {
+        flex-wrap: wrap;
+        padding: 14px;
+        gap: 12px;
+    }
+
+    .distribution-step-content {
+        flex-basis: calc(100% - 110px);
+    }
+
+    .distribution-workflow-step .distribution-status {
+        margin-left: 44px;
+    }
+
+    .distribution-progress {
+        padding: 18px;
+    }
+
+    .distribution-delivery-grid {
+        gap: 10px;
+    }
+
+    .distribution-delivery-grid > div {
+        padding: 18px 10px;
+    }
+
+    .distribution-progress-heading {
+        flex-wrap: wrap;
+    }
+
+    .secure-distribution-page .question-search {
+        min-width: 0;
+        width: 100%;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .distribution-delivery-grid {
+        grid-template-columns: 1fr;
+    }
+
+}

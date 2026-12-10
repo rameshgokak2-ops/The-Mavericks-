@@ -1,12 +1,28 @@
+# Environment and secrets
 .env
 .env.*
 !.env.example
+
+# Python
 .venv/
 venv/
 __pycache__/
 *.pyc
+
+# Database
 *.db
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Frontend
+node_modules/
+dist/
+
+# VS Code
 .vscode/
+
+# Local backups
 backend-backup/
 security-update/
 backend-local/

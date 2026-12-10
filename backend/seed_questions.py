@@ -1,4 +1,3 @@
-
 import sqlite3
 from backend.database import DB_PATH, initialize_database
 
@@ -6,22 +5,28 @@ TOTAL_QUESTIONS = 3000
 TOTAL_TOPICS = 10
 TOTAL_SETTERS = 40
 
+
 def seed_questions():
     initialize_database()
 
     conn = sqlite3.connect(DB_PATH)
 
     try:
-        # Clear previously generated demo questions
-        conn.execute("DELETE FROM questions")
+        # Prevent overwriting existing questions
+        existing_count = conn.execute(
+            "SELECT COUNT(*) FROM questions"
+        ).fetchone()[0]
+
+        if existing_count > 0:
+            print("Question bank already contains questions.")
+            return
 
         questions = []
 
         for i in range(TOTAL_QUESTIONS):
-            topic = (i % TOTAL_TOPICS) + 1
-            setter_id = ((i // TOTAL_TOPICS) % TOTAL_SETTERS) + 1
+            topic = ((i + i // TOTAL_SETTERS) % TOTAL_TOPICS) + 1
+            setter_id = (i % TOTAL_SETTERS) + 1
 
-            # Difficulty scale: 1 (easy) to 5 (hard)
             difficulty = (i // TOTAL_TOPICS) % 5 + 1
 
             question_text = (
@@ -53,6 +58,7 @@ def seed_questions():
         print(f"Successfully stored {count} questions!")
         print("Topics: 10")
         print("Question setters: 40")
+        print("Questions per setter: 75")
         print("Difficulty levels: 1 to 5")
 
     finally:

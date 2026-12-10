@@ -1,0 +1,566 @@
+/* =========================================
+   GHOST PAPER - AUDIT LOGS
+   TEAM: THE MAVERICKS
+========================================= */
+
+.audit-logs-page {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    min-width: 0;
+}
+
+
+/* =========================================
+   HEADING ACTIONS
+========================================= */
+
+.audit-heading-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.audit-secondary-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 42px;
+    padding: 10px 16px;
+    background: #FFFFFF;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    color: #102A43;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.audit-secondary-button:hover:not(:disabled) {
+    background: #F0F4F8;
+    border-color: #BCCCDC;
+}
+
+.audit-secondary-button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+
+/* =========================================
+   AUDIT EVENT CATEGORIES
+========================================= */
+
+.audit-category-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.audit-category {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px;
+    background: #F7F9FC;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    transition: background 0.2s ease;
+}
+
+.audit-category:hover {
+    background: #F0F4F8;
+}
+
+.audit-category-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    background: #F7F2E7;
+    color: #967438;
+    border-radius: 8px;
+}
+
+.audit-category h4 {
+    color: var(--primary);
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.audit-category p {
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   AUDIT SEARCH AND FILTERS
+========================================= */
+
+.audit-logs-page .question-filters {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.audit-logs-page .question-search {
+    flex: 1;
+    min-width: 220px;
+}
+
+.audit-logs-page .question-filters select {
+    min-height: 42px;
+    padding: 10px 14px;
+    background: #F7F9FC;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    color: var(--text-secondary);
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.audit-logs-page .question-filters select:focus,
+.audit-logs-page .question-search input:focus {
+    outline: 2px solid #C5A059;
+    outline-offset: 2px;
+}
+
+.audit-logs-page .question-filters select:disabled,
+.audit-logs-page .question-filters input:disabled {
+    cursor: not-allowed;
+}
+
+
+/* =========================================
+   AUDIT RECORDS TABLE
+========================================= */
+
+.audit-logs-page .question-table-wrapper {
+    overflow-x: auto;
+}
+
+.audit-logs-page .question-table {
+    min-width: 1100px;
+}
+
+.audit-logs-page .question-table th {
+    white-space: nowrap;
+}
+
+.audit-table td {
+    vertical-align: middle;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.audit-table tbody tr:hover {
+    background: #F7F9FC;
+}
+
+.audit-logs-page .question-empty {
+    min-height: 280px;
+}
+
+
+/* EVENT ID */
+
+.audit-event-id {
+    display: inline-block;
+    color: #102A43;
+    font-size: 12px;
+    font-weight: 600;
+    font-family: Consolas, monospace;
+    white-space: nowrap;
+}
+
+
+/* TIMESTAMP */
+
+.audit-timestamp {
+    min-width: 155px;
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+
+/* USER DETAILS */
+
+.audit-user {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 140px;
+}
+
+.audit-user strong {
+    color: #102A43;
+    font-size: 13px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.audit-user span {
+    color: var(--text-secondary);
+    font-size: 11px;
+}
+
+
+/* RESOURCE ID */
+
+.audit-resource-id {
+    display: block;
+    max-width: 190px;
+    color: var(--text-secondary);
+    font-family: Consolas, monospace;
+    font-size: 11px;
+    overflow-wrap: anywhere;
+}
+
+
+/* EVENT DESCRIPTION */
+
+.audit-description {
+    min-width: 230px;
+    max-width: 340px;
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================================
+   AUDIT STATUS INDICATORS
+========================================= */
+
+.audit-status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 6px 10px;
+    background: #F0F4F8;
+    border: 1px solid #D9E2EC;
+    border-radius: 6px;
+    color: #486581;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.audit-status-success {
+    background: #EAF7EF;
+    border-color: #C5E7D0;
+    color: #237A45;
+}
+
+.audit-status-failed {
+    background: #FFF1E6;
+    border-color: #F2D5B8;
+    color: #A65316;
+}
+
+.audit-status-denied {
+    background: #FDECEC;
+    border-color: #F1C5C5;
+    color: #B42318;
+}
+
+
+/* =========================================
+   ERROR MESSAGE
+========================================= */
+
+.audit-error {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px 20px;
+    background: #FFF1F1;
+    border: 1px solid #F1C5C5;
+    border-radius: 8px;
+    color: #B42318;
+}
+
+.audit-error > svg {
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.audit-error > div {
+    flex: 1;
+    min-width: 0;
+}
+
+.audit-error strong {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.audit-error p {
+    margin-top: 5px;
+    font-size: 12px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.audit-error button {
+    padding: 8px 14px;
+    background: #FFFFFF;
+    border: 1px solid #F1C5C5;
+    border-radius: 6px;
+    color: #B42318;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.audit-error button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+
+/* =========================================
+   LOADING ANIMATION
+========================================= */
+
+.audit-spinner {
+    color: #C5A059;
+    animation: audit-spin 1s linear infinite;
+}
+
+@keyframes audit-spin {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+
+/* =========================================
+   PAGINATION
+========================================= */
+
+.audit-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.audit-pagination {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.audit-pagination button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 36px;
+    padding: 8px 12px;
+    background: #FFFFFF;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    color: #102A43;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.audit-pagination button:hover:not(:disabled) {
+    background: #F0F4F8;
+}
+
+.audit-pagination button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+.audit-pagination > span {
+    color: var(--text-secondary);
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+
+/* =========================================
+   AUDIT TRAIL INTEGRITY
+========================================= */
+
+.audit-integrity-status {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    min-height: 200px;
+    padding: 30px;
+    background: #F7F9FC;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.audit-integrity-status svg {
+    color: #967438;
+}
+
+.audit-integrity-status h4 {
+    color: var(--primary);
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.audit-integrity-status p {
+    max-width: 540px;
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   KEYBOARD ACCESSIBILITY
+========================================= */
+
+.audit-logs-page button:focus-visible,
+.audit-logs-page select:focus-visible {
+    outline: 2px solid #C5A059;
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 900px) {
+
+    .audit-category-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .audit-logs-page .question-search {
+        flex-basis: 100%;
+    }
+
+    .audit-heading-actions {
+        flex-wrap: wrap;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .audit-logs-page {
+        gap: 18px;
+    }
+
+    .audit-category {
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .audit-category-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .audit-category h4 {
+        font-size: 13px;
+    }
+
+    .audit-category p {
+        font-size: 11px;
+    }
+
+    .audit-heading-actions {
+        width: 100%;
+    }
+
+    .audit-heading-actions button {
+        flex: 1;
+    }
+
+    .audit-logs-page .question-search {
+        min-width: 0;
+        width: 100%;
+    }
+
+    .audit-logs-page .question-filters select,
+    .audit-logs-page .question-filters
+    .audit-secondary-button {
+        width: 100%;
+    }
+
+    .audit-footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .audit-pagination {
+        width: 100%;
+        justify-content: space-between;
+        gap: 8px;
+    }
+
+    .audit-pagination button {
+        padding: 8px 10px;
+        font-size: 11px;
+    }
+
+    .audit-error {
+        flex-wrap: wrap;
+        padding: 14px;
+    }
+
+    .audit-integrity-status {
+        min-height: 180px;
+        padding: 20px;
+    }
+
+}
+
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .audit-spinner {
+        animation: none;
+    }
+
+    .audit-logs-page * {
+        transition: none;
+    }
+
+}
